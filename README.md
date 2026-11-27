@@ -33,7 +33,12 @@ A journey for the history of the human beings which show how its evolution requi
 
 | | | | |
 | :---: |:---: |:---: |:---: |
-|<img src="Pics/Egyptian_Civilization_US.jpg" width="128"/><br>**The Egyptian Civilization**<br>[Download](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Civilization_US_EBook.pdf)<br> 18 Pages. English.|<img src="Pics/Egyptian_Maths_US.jpg" width="128"/><br>**Egyptian Maths to Survive**<br>[Download](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Maths_US_EBook.pdf)<br> 34 Pages. English.|<img src="Pics/Egyptian_Giza_US.jpg" width="128"/><br>**The Great Pyramid of Giza**<br>[Download](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egypt_Giza_US_EBook.pdf)<br> 24 Pages. English.||
+|<img src="Pics/Egyptian_Civilization_US.jpg" width="128"/><br>18 Pages|<img src="Pics/Egyptian_Maths_US.jpg" width="128"/><br>34 Pages|<img src="Pics/Egyptian_Giza_US.jpg" width="128"/><br>24 Pages||
+|**The Egyptian Civilization**|**Egyptian Maths to Survive**|**The Great Pyramid of Giza**||
+|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Civilization_US_EBook.pdf)|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Maths_US_EBook.pdf)|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egypt_Giza_US_EBook.pdf)||
+|**La Civilización Egipcia**|**Matemáticas de Supervicencia Egipcias**|**La Gran Pirámide de Giza**||
+|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Civilization_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Maths_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egypt_Giza_ES.pdf)||
+
 
 
 ### Fables Sacred Geometry
