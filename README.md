@@ -39,6 +39,17 @@ A journey for the history of the human beings which show how its evolution requi
 |**La Civilización Egipcia**|**Matemáticas de Supervicencia Egipcias**|**La Gran Pirámide de Giza**||
 |[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Civilization_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egyptian_Maths_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Egypt_Giza_ES.pdf)||
 
+## Mesopotamia: the Fertile Crescent
+
+(AI-generated summary) This *Sacred Geometry* booklet series explores how ancient Mesopotamia developed a pioneering mathematical system—including sexagesimal numerals and Pythagorean triplets—to manage intensive agriculture and land division in Babylon. It analyzes how taxing land parcels by their diagonal rather than their area softened fiscal pressure to prevent uprisings, driving the calculation of irrational numbers such as $\sqrt{2}$ and $\pi$ on clay tablets. Facing the violent, unpredictable floods of the Tigris and Euphrates, Babylonian priests perfected astronomical observation and the solar calendar using gnomons and records like the *MUL.APIN* (approximating $\sqrt{3}$) to anticipate catastrophes and ensure survival. Finally, it connects this science to religion and monumental architecture, showing how tracking Jupiter (Enlil) and Venus (Ishtar) from ziggurats guided censuses and wars, while burials beneath homes legitimized family land ownership.
+
+| | | | |
+| :---: |:---: |:---: |:---: |
+|<img src="Pics/Mesopotamia1.jpg" width="128"/><br>22 Pages|<img src="Pics/Mesopotamia2.jpg" width="128"/><br>23 Pages|<img src="Pics/Mesopotamia3.jpg" width="128"/><br>20 Pages|<img src="Pics/Mesopotamia4.jpg" width="128"/><br>20 Pages|
+|**Mesopotamia, the Fertile Crescent**|**Mesopotamian Maths for Governance**|**Mesopotamian Maths to Survive**|**Rituals and Dignification of Death**|
+|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Civilization_US.pdf)|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Maths_US.pdf)|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Maths_2_US.pdf)|[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Rituals_US.pdf)|
+|**Mesopotamia, el creciente fértil**|**Matemáticas para la Gobernanza en Mesopotamia**|**Matemáticas para Sobrevivir en Mesopotamia**|**Rituales y Dignificación de la Muerte**|
+|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Civilization_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Maths_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Maths_2_ES.pdf)|[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Mesopotamian_Rituals_ES.pdf)|
 
 
 ### Fables Sacred Geometry
