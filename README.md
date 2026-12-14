@@ -74,7 +74,7 @@ The formulae which describe everything
 # Vídeos
 
 
-## Unum Et Diversum
+## Vídeos Unum Et Diversum
 
 | | | | |
 | :---: |:---: |:---: |:---: |
@@ -82,6 +82,13 @@ The formulae which describe everything
 |**Resumen**(IA)<br>Frente a la polarización y la previsible crispación del panorama electoral, este proyecto plantea ir contracorriente para reivindicar aquello que nos une: nuestro origen común, la construcción compartida y la ética de la convivencia.|**Resumen**(IA)<br> A partir de la histórica fotografía del «Pálido Punto Azul» de la Voyager 1 tomada por impulso de Carl Sagan, este episodio recuerda la pequeñez de nuestra existencia en el cosmos. Subraya la responsabilidad ética ineludible de tratarnos con mayor amabilidad y de cuidar el único hogar compartido que tenemos.|**Resumen**(IA)<br>Basado en el discurso de la astronauta Christina Koch (Premio Princesa de Asturias de la Concordia 2026), el episodio reflexiona sobre la fragilidad de la Tierra vista desde el espacio. Transmite un llamado a la unidad, instando a reconocer que la humanidad comparte una única tripulación y que la plenitud reside en elegir el cuidado mutuo y el triunfo diario del amor.|**Resumen**(IA)<br>A través de la fotografía SMACS 0723 del telescopio espacial James Webb —que captura miles de galaxias en una porción de cielo equivalente a un grano de arena sostenido a la distancia del brazo— el episodio confronta la inmensidad insondable del universo. Frente a esta escala, lanza una reflexión directa sobre la desproporción de nuestra propia soberbia: una invitación a la humildad y a cuestionar cuán importantes nos creemos realmente.|
 |<img src="Pics/Legacy.jpg" width="128"/><br>**Día 5. Earth**<br>[▶️](https://drive.google.com/file/d/1QE-zondqh7EF9mxJx4E3kEhpGSolNREB/view?usp=drive_link)<br> Spanish|<img src="Pics/Leviatan.jpg" width="128"/><br>**Día 6. Leviatan**<br>[▶️](https://drive.google.com/file/d/1jHqiIDX4E3-TnQhQDktC9PD42qN-bexm/view?usp=drive_link)<br> Spanish|<img src="Pics/LUCA_.jpg" width="128"/><br>**Día 7/1. LUCA**<br>[▶️](https://drive.google.com/file/d/17HuHYeWTszOjRgi8oDXqNy9wXHGLR4Pf/view?usp=drive_link)<br> Spanish|<img src="Pics/Shanidar.jpg" width="128"/><br>**Día 7/2. Shanidar**<br>[▶️](https://drive.google.com/file/d/19zC-VEzPrNub6D16YcOwtYpM313VtDjV/view?usp=drive_link)<br> Spanish|
 |**Resumen**(IA)<br>El episodio traza la historia geológica de la Tierra desde su formación hace 4.500 millones de años hasta el Antropoceno, contrastando la fugacidad de los 30.000 años de dominio humano con la longevidad de cianobacterias y dinosaurios. Concluye con una advertencia sobre el destino inevitable del planeta y la futilidad de la avaricia y la violencia humana ante la escala del tiempo cósmico.|**Resumen**(IA)<br>A partir del evento Carrington de 1859, el episodio ilustra la amenaza de una Eyección de Masa Coronal masiva sobre nuestra red eléctrica contemporánea. Presenta dos futuros posibles: una utopía de cooperación global que evita el colapso, o una distopía de caos y supervivencia donde la avaricia política destruye la civilización.|**Resumen**(IA)<br>Partiendo de la diversidad humana actual para buscar nuestra raíz común, el episodio viaja al universo primigenio de hidrógeno y recorre la forja de estrellas, planetas y caldo prebiótico hasta el surgimiento fortuito pero inevitable de LUCA. La conclusión central es que la vida no es una excepción milagrosa, sino una regla natural y necesaria derivada únicamente de las leyes de la física y la química.|Lo que nos hizo humanos está en nuestro ADN|
+
+## Astronomy videos
+
+| | | | |
+| :---: |:---: |:---: |:---: |
+|<img src="Pics/jellyfish.jpg" width="128"/><br>**Viaje al interior de una supernova**<br>[▶️](https://drive.google.com/file/d/1bQCbwNxGp7wRktoyunGOgcPJ6_Zv636M/view?usp=drive_link)<br> Spanish||||
+
 
 # A3 Posters Nebulae
 
