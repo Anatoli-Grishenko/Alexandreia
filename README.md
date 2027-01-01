@@ -14,7 +14,7 @@ These have been my main astronomic targets since 2024. They have evolved as my e
 | :---: |:---: |:---: |:---: |
 |<img src="Pics/MyMagazine_US.jpg" width="128"/><br>83 pages|<img src="Pics/MyCatalog_US.jpg" width="128"/><br>415 Pages|||||
 |**Magazine**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Magazine_US.pdf) |**Technical Calatog**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/MyCatalogue_US.pdf) | | |
-|**Magazine**<br>[Descargar en Español 🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Magazine_US.pdf) | **Catálogo Técnico**<br>[Descargar en Español🇪 🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/MyCatalogue_US.pdf) | | |
+|**Magazine**<br>[Descargar en Español 🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Magazine_US.pdf) | **Catálogo Técnico**<br>[Descargar en Español 🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/MyCatalogue_US.pdf) | | |
 
 ## Thematic
 
