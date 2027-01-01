@@ -6,8 +6,20 @@ Welcome to my particular, and very personal, Library of Alexandria. I will leave
 
 My astrophotography activity dressed with some personal thoughts.
 
+## Full Collection
+
+These have been my main astronomic targets since 2024. They have evolved as my equipment and skills evolved too.
+
 | | | | |
 | :---: |:---: |:---: |:---: |
+|<img src="Pics/MyMagazine_US.jpg" width="128"/><br>83 pages|<img src="Pics/MyCatalog_US.jpg" width="128"/><br>415 Pages|||||
+|**Magazine**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/MyMagazine_US.pdf) |**Technical Calatog**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/MyMagazine_US.pdf) | | |
+|**Magazine**<br>[Descargar en Español🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Supernova_US.pdf) | **Catálogo Técnico**<br>[Descargar en Español🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Supernova_US.pdf) | | |
+
+## Thematic
+
+| | | | |
+| :---: |:---: |:---: |:---: |:---: |
 |<img src="Pics/Supernova_US.jpg" width="128"/><br>40 pages|<img src="Pics/Moon_US.jpg" width="128"/><br>100 Pages|||
 |**Supernova: The Death of titans**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Supernova_US.pdf)|**Our Moon**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/OurMoon_US.pdf)|||
 |**Supernova: La Muerte de Titanes**<br>[Descargar en Español (Trad. IA)🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Supernova_ES.pdf)|**Nuestra Luna**<br>[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Luna.pdf)|||
