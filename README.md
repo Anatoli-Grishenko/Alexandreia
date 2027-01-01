@@ -19,7 +19,7 @@ These have been my main astronomic targets since 2024. They have evolved as my e
 ## Thematic
 
 | | | | |
-| :---: |:---: |:---: |:---: |:---: |
+| :---: |:---: |:---: |:---: |
 |<img src="Pics/Supernova_US.jpg" width="128"/><br>40 pages|<img src="Pics/Moon_US.jpg" width="128"/><br>100 Pages|||
 |**Supernova: The Death of titans**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Supernova_US.pdf)|**Our Moon**<br>[Download in English 🇬🇧](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/OurMoon_US.pdf)|||
 |**Supernova: La Muerte de Titanes**<br>[Descargar en Español (Trad. IA)🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Supernova_ES.pdf)|**Nuestra Luna**<br>[Descargar en Español (Trad. IA)	🇪🇸](https://github.com/Anatoli-Grishenko/Alexandreia/releases/download/The_Shelf/Luna.pdf)|||
